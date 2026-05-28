@@ -1,0 +1,10 @@
+2026-05-27 23:09:02,382 [INFO] Project root: C:\Users\hello\Desktop\archive
+2026-05-27 23:09:02,491 [INFO] Đã sao chép C:\Users\hello\Desktop\archive\train.json -> C:\Users\hello\Desktop\archive\data\raw\train.json
+2026-05-27 23:09:02,494 [INFO] Đã sao chép C:\Users\hello\Desktop\archive\valid.json -> C:\Users\hello\Desktop\archive\data\raw\valid.json
+2026-05-27 23:09:04,315 [INFO] Đã đọc raw train=95400, valid=1000
+2026-05-27 23:09:08,633 [INFO] Xử lý xong split: input=95400, kept=95394, parse_fail=6
+2026-05-27 23:09:08,674 [INFO] Xử lý xong split: input=1000, kept=1000, parse_fail=0
+2026-05-27 23:09:10,245 [INFO] D2 cap = 12475 (median=12475, num_types=8)
+2026-05-27 23:09:10,361 [INFO] D3 hard=56621, soft_types=2, cap_soft=20000
+2026-05-27 23:09:21,133 [INFO] D0=95394 D1=60034 D2=77051 D3=95366 overfit=100 valid=1000
+2026-05-27 23:09:21,133 [INFO] parse_success_train=0.9999 parse_success_valid=1.0000

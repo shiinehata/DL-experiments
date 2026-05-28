@@ -1,0 +1,31 @@
+run_id,method,data,prompt,learning_rate,epochs,lora_r,needs_base,purpose,person
+E00,pretrained,none,p0_short,,,,False,Pretrained baseline P0,3
+E01,lora,train_overfit_100,p0_short,0.0002,1,16,False,Overfit 100 LoRA-main,2
+E02,full,train_overfit_100,p0_short,2e-05,1,,False,Overfit 100 full FT0,2
+E03,lora,D0,p0_short,0.0002,1,16,False,D0+L1+P0 main baseline,1
+E04,lora,D0,p1_instruction,0.0002,1,16,False,D0+L1+P1,3
+E05,lora,D0,p0_short,0.0002,1,8,False,D0+L0+P0,1
+E06,lora,D0,p1_instruction,0.0002,1,8,False,D0+L0+P1,3
+E07,lora,D1,p0_short,0.0002,1,16,False,D1+L1+P0,1
+E08,lora,D1,p1_instruction,0.0002,1,16,False,D1+L1+P1,3
+E09,lora,D1,p0_short,0.0002,1,8,False,D1+L0+P0,1
+E10,lora,D1,p1_instruction,0.0002,1,8,False,D1+L0+P1,3
+E11,lora,D2,p0_short,0.0002,1,16,False,D2+L1+P0,1
+E12,lora,D2,p1_instruction,0.0002,1,16,False,D2+L1+P1,3
+E13,lora,D2,p0_short,0.0002,1,8,False,D2+L0+P0,1
+E14,lora,D2,p1_instruction,0.0002,1,8,False,D2+L0+P1,3
+E15,full,D0,p0_short,2e-05,1,,False,D0+FT0+P0,2
+E16,full,D0,p0_short,5e-05,1,,False,D0+FT1+P0,2
+E17,full,D1,p0_short,2e-05,1,,False,D1+FT0+P0,2
+E18,full,D1,p0_short,5e-05,1,,False,D1+FT1+P0,2
+E19,full,D0,p1_instruction,2e-05,1,,False,D0+FT0+P1,2
+E20,full,D0,p1_instruction,5e-05,1,,False,D0+FT1+P1,2
+E21,full,D1,p1_instruction,2e-05,1,,False,D1+FT0+P1,2
+E22,full,D1,p1_instruction,5e-05,1,,False,D1+FT1+P1,2
+E23,lora,D3,p0_short,0.0002,1,16,False,D3+L1+P0,1
+E24,lora,D1,p0_short,0.0002,2,16,False,D1+L1+P0 epoch=2,1
+E25,lora,D0,p0_short,0.0002,2,16,False,D0+L1+P0 epoch=2,1
+E26,inference,,p0_short,,,,True,Inference greedy 16 tokens,3
+E27,inference,,p0_short,,,,True,Inference greedy 32 tokens,3
+E29,inference,,p0_short,,,,True,Inference beam=3,3
+E30,inference,,p0_short,,,,True,Inference rep_penalty=1.1,3

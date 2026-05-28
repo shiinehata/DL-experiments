@@ -1,0 +1,30 @@
+python src/run_experiment.py --run-id E00
+python src/run_experiment.py --run-id E01
+python src/run_experiment.py --run-id E02
+python src/run_experiment.py --run-id E03
+python src/run_experiment.py --run-id E04
+python src/run_experiment.py --run-id E05
+python src/run_experiment.py --run-id E06
+python src/run_experiment.py --run-id E07
+python src/run_experiment.py --run-id E08
+python src/run_experiment.py --run-id E09
+python src/run_experiment.py --run-id E10
+python src/run_experiment.py --run-id E11
+python src/run_experiment.py --run-id E12
+python src/run_experiment.py --run-id E13
+python src/run_experiment.py --run-id E14
+python src/run_experiment.py --run-id E15
+python src/run_experiment.py --run-id E16
+python src/run_experiment.py --run-id E17
+python src/run_experiment.py --run-id E18
+python src/run_experiment.py --run-id E19
+python src/run_experiment.py --run-id E20
+python src/run_experiment.py --run-id E21
+python src/run_experiment.py --run-id E22
+python src/run_experiment.py --run-id E23
+python src/run_experiment.py --run-id E24
+python src/run_experiment.py --run-id E25
+python src/run_experiment.py --run-id E26 --base-run-id E03
+python src/run_experiment.py --run-id E27 --base-run-id E03
+python src/run_experiment.py --run-id E29 --base-run-id E03
+python src/run_experiment.py --run-id E30 --base-run-id E03
