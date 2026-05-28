@@ -1,3 +1,5 @@
 runs/
 logs/
 AGENTS.md
+__pycache__/
+*.pyc
